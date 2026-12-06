@@ -1,7 +1,7 @@
 // ===== EDIT ME: contact, hours, menu =====
 const HOURS = "Daily, 12 PM to 10 PM (please confirm)";
 // type: v = veg, n = non-veg, e = egg. price: number, or null = "Ask at cafe".
-// img: file in /assets, or null for a placeholder.
+// img: image path relative to this page, or null for a placeholder.
 const P="";
 function fb(i){const d=document.createElement("div");d.className="wash";d.textContent="illustration coming soon";i.replaceWith(d)} // graceful fallback
 const MENU = {
@@ -15,22 +15,22 @@ const MENU = {
   {n:"Bombay Sandwich",p:120,t:"v",img:"bombay-sandwich.jpg"},{n:"Chicken Tikka Sandwich",p:null,t:"n",img:"chicken-tikka-sandwich.jpg"}]},
  "Momos":{items:[{n:"Veg Momos",p:90,t:"v",img:"veg-momos.jpg"},{n:"Chicken Momos",p:100,t:"n",img:"chicken-momos.jpg"}]},
  "Chinese":{items:[
-  {n:"Veg Noodles",p:90,t:"v",img:"noodles.jpg"},{n:"Veg Fried Rice",p:90,t:"v",img:"fried-rice.jpg"},
-  {n:"Manchurian",p:90,t:"v",img:"manchurian.jpg"},{n:"Manchurian Rice",p:100,t:"v",img:"manchurian-rice.jpg"},
-  {n:"Cocktail Rice",p:100,t:"v",img:"fried-rice.jpg"},{n:"Chilli Paneer",p:120,t:"v",img:"chilli-paneer.jpg"},
-  {n:"Chilly Chicken",p:130,t:"n",img:"chilli-chicken.jpg"}]},
+  {n:"Veg Noodles",p:90,t:"v",img:"menu-images/veg-noodles.png"},{n:"Veg Fried Rice",p:90,t:"v",img:"menu-images/veg-fried-rice.png"},
+  {n:"Manchurian",p:90,t:"v",img:"menu-images/manchurian.png"},{n:"Manchurian Rice",p:100,t:"v",img:"manchurian-rice.jpg"},
+  {n:"Cocktail Rice",p:100,t:"v",img:"menu-images/cocktail-rice.png"},{n:"Chilli Paneer",p:120,t:"v",img:"menu-images/chilli-paneer.png"},
+  {n:"Chilly Chicken",p:130,t:"n",img:"menu-images/chilly-chicken.png"}]},
  "Fries & Snacks":{items:[
-  {n:"French Fries",p:100,t:"v",img:"french-fries.jpg"},{n:"Peri Peri Fries",p:110,t:"v",img:"peri-peri-fries.jpg"},
-  {n:"Chicken 65",p:130,t:"n",img:"chicken-65.jpg"},{n:"Chicken Lollipop",p:160,t:"n",img:"chicken-lollipop.jpg"},
-  {n:"Anda Omelette",p:70,t:"e",img:"anda-omelette.jpg"},{n:"Anda Pouch",p:70,t:"e",img:"anda-pouch.jpg"}]},
+  {n:"French Fries",p:100,t:"v",img:"menu-images/french-fries.png"},{n:"Peri Peri Fries",p:110,t:"v",img:"menu-images/peri-peri-fries.png"},
+  {n:"Chicken 65",p:130,t:"n",img:"menu-images/chicken-65.png"},{n:"Chicken Lollipop",p:160,t:"n",img:"menu-images/chicken-lollipop.png"},
+  {n:"Anda Omelette",p:70,t:"e",img:"menu-images/anda-omelette.png"},{n:"Anda Pouch",p:70,t:"e",img:"menu-images/anda-pouch.png"}]},
  "Maggi":{items:[
   {n:"Maggi",p:null,t:"v",img:"maggi.jpg"},{n:"Veg Maggi",p:null,t:"v",img:"veg-maggi.jpg"},
   {n:"Cheese Masala Maggi",p:90,t:"v",img:"cheese-masala-maggi.jpg"},{n:"Chicken Maggi",p:130,t:"n",img:"chicken-maggi.jpg"}]},
  "Beverages":{items:[
-  {n:"Hot Coffee",p:30,img:"hot-coffee.jpg"},{n:"Cold Coffee",p:70,img:"cold-coffee.jpg"},
-  {n:"Lemon Tea",p:10,img:"lemon-tea.jpg"},{n:"Black Tea",p:null,img:"black-tea.jpg"},
-  {n:"KitKat Shake",p:120,img:"chocolate-shake.jpg"},{n:"Oreo Shake",p:120,img:"oreo-shake.jpg"},
-  {n:"Chocolate Shake",p:120,img:"chocolate-shake.jpg"},{n:"Strawberry Shake",p:null,img:"strawberry-shake.jpg"}]}
+  {n:"Hot Coffee",p:30,img:"hot-coffee.jpg"},{n:"Cold Coffee",p:70,img:"menu-images/cold-coffee.png"},
+  {n:"Lemon Tea",p:10,img:"menu-images/lemon-tea.png"},{n:"Black Tea",p:null,img:"menu-images/black-tea.png"},
+  {n:"KitKat Shake",p:120,img:"menu-images/kitkat-shake.png"},{n:"Oreo Shake",p:120,img:"menu-images/oreo-shake.png"},
+  {n:"Chocolate Shake",p:120,img:"menu-images/chocolate-shake.png"},{n:"Strawberry Shake",p:null,img:"menu-images/strawberry-shake.png"}]}
 };
 // ===== Menu =====
 const tabs=document.getElementById("tabs"),grid=document.getElementById("grid"),mnote=document.getElementById("mnote");
