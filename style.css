@@ -28,12 +28,13 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:1rem}
 .tabs{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2.5rem}
 .tab{font:inherit;cursor:pointer;padding:.55rem 1.2rem;border-radius:999px;border:2px solid var(--sand);background:none;color:var(--sand);transition:.2s}
 .tab.on,.tab:hover{background:var(--sand);color:var(--moss);font-weight:700}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.2rem;max-width:1000px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));grid-auto-rows:1fr;gap:1.2rem;max-width:1000px;margin:auto}
 .item{background:#FAF3E1;color:var(--deep);border-radius:18px;padding:1.2rem;display:flex;flex-direction:column;align-items:center;gap:.6rem;animation:pop .5s both;transition:.25s}
 .item:hover{transform:translateY(-6px) rotate(-1deg)}
-.item img{width:100%;height:150px;object-fit:contain;border-radius:10px}
+.item img{display:block;flex:0 0 150px;width:100%;height:150px;object-fit:contain;object-position:center;border-radius:10px}
 .wash{width:110px;height:110px;border-radius:58% 42% 55% 45%/48% 56% 44% 52%;background:radial-gradient(circle at 35% 35%,var(--blossom),var(--sky));opacity:.55;display:grid;place-items:center;font-size:.65rem;text-align:center;color:var(--deep);padding:.5rem}
-.item h3{font-size:1.1rem}
+.item .wash{width:100%;height:150px;flex:0 0 150px}
+.item h3{width:100%;min-height:2.42rem;display:flex;align-items:center;justify-content:center;text-align:center;font-size:1.1rem}
 @keyframes pop{from{opacity:0;transform:translateY(16px)}}
 .visit{text-align:center}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;max-width:1000px;margin:2rem auto 0}
@@ -61,7 +62,7 @@ footer{background:var(--deep);color:var(--sand);text-align:center;padding:1.5rem
 .item .dot{position:absolute;top:.8rem;right:.8rem;margin:0}
 .item{position:relative}
 .cnote{min-height:1.4em;margin-bottom:1rem;font-style:italic;color:var(--sky)}
-.price{font-weight:700;color:var(--terra);font-size:1.15rem}
+.price{display:flex;align-items:center;justify-content:center;width:100%;min-height:1.85rem;font-weight:700;color:var(--terra);font-size:1.15rem}
 .price.ask{font-size:.85rem;font-weight:500;color:var(--deep);opacity:.65}
 .view{position:relative;height:300px;overflow:hidden;background:var(--deep)}
 .view svg{position:absolute;inset:0;width:100%;height:100%}

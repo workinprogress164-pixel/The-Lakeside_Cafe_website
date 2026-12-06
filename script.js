@@ -24,7 +24,7 @@ const MENU = {
   {n:"Chicken 65",p:130,t:"n",img:"menu-images/chicken-65.png"},{n:"Chicken Lollipop",p:160,t:"n",img:"menu-images/chicken-lollipop.png"},
   {n:"Anda Omelette",p:70,t:"e",img:"menu-images/anda-omelette.png"},{n:"Anda Pouch",p:70,t:"e",img:"menu-images/anda-pouch.png"}]},
  "Maggi":{items:[
-  {n:"Maggi",p:null,t:"v",img:"maggi.jpg"},{n:"Veg Maggi",p:null,t:"v",img:"veg-maggi.jpg"},
+  {n:"Maggi",p:null,t:"v",img:"menu-images/maggi.png"},{n:"Veg Maggi",p:null,t:"v",img:"veg-maggi.jpg"},
   {n:"Cheese Masala Maggi",p:90,t:"v",img:"cheese-masala-maggi.jpg"},{n:"Chicken Maggi",p:130,t:"n",img:"chicken-maggi.jpg"}]},
  "Beverages":{items:[
   {n:"Hot Coffee",p:30,img:"hot-coffee.jpg"},{n:"Cold Coffee",p:70,img:"menu-images/cold-coffee.png"},
