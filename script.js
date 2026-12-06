@@ -2,7 +2,7 @@
 const HOURS = "Daily, 12 PM to 10 PM (please confirm)";
 // type: v = veg, n = non-veg, e = egg. price: number, or null = "Ask at cafe".
 // img: file in /assets, or null for a placeholder.
-const P="assets/food/";
+const P="";
 function fb(i){const d=document.createElement("div");d.className="wash";d.textContent="illustration coming soon";i.replaceWith(d)} // graceful fallback
 const MENU = {
  "Pizza":{note:"Other varieties of pizza also available.",items:[
