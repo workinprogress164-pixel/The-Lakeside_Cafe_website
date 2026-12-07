@@ -236,12 +236,49 @@
 
 <section class="view" aria-label="Lakeside view">
   <svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="lake-depth" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#205C63"/><stop offset="42%" stop-color="#10434B"/><stop offset="100%" stop-color="#092F33"/>
+      </linearGradient>
+      <linearGradient id="lake-sunset" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#EA8913" stop-opacity=".5"/><stop offset="55%" stop-color="#EA8913" stop-opacity=".2"/><stop offset="100%" stop-color="#EA8913" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
     <rect width="1440" height="320" fill="#7FC7CC"/><circle cx="1090" cy="110" r="52" fill="#EA8913"/>
     <path d="M0 200 Q200 120 420 190 T860 170 T1440 190 V320H0Z" fill="#4B5B34"/>
-    <rect y="215" width="1440" height="105" fill="#092F33"/>
-    <g stroke="#7FC7CC" stroke-width="3" stroke-linecap="round" fill="none" class="rip">
-      <path d="M120 250h120M520 270h160M900 245h130M1180 275h140"/><path d="M300 290h90M760 292h110"/></g>
-    <path d="M1090 215v-6M1060 225h60M1075 240h30" stroke="#EA8913" stroke-width="4" opacity=".6" stroke-linecap="round"/>
+    <path d="M0 203 C150 209 285 198 430 204 C590 211 720 199 875 205 C1030 211 1175 198 1310 203 Q1380 207 1440 202 V320H0Z" fill="url(#lake-depth)"/>
+    <path d="M0 225 C160 215 295 235 455 224 C615 214 765 236 925 224 C1085 213 1245 234 1440 219 V320H0Z" fill="#1A5159" opacity=".38"/>
+    <path d="M0 264 C165 251 300 272 485 260 C660 249 820 273 995 259 C1160 247 1300 268 1440 254 V320H0Z" fill="#092F33" opacity=".48"/>
+    <path class="lake-sunset-reflection" d="M1082 202 Q1090 207 1098 202 C1099 222 1118 239 1138 256 Q1090 248 1042 256 C1062 239 1081 222 1082 202Z" fill="url(#lake-sunset)"/>
+    <g class="lake-ripples-far" fill="none" stroke="#7FC7CC" stroke-width="1.8" stroke-linecap="round" opacity=".42">
+      <path d="M35 223 Q57 216 79 223 T123 223"/>
+      <path d="M205 234 Q232 226 259 234 T313 234"/>
+      <path d="M390 220 Q420 214 450 220 T510 220"/>
+      <path d="M580 232 Q607 224 634 232 T688 232"/>
+      <path d="M750 221 Q778 214 806 221 T862 221"/>
+      <path d="M918 233 Q942 227 966 233 T1014 233"/>
+      <path d="M1162 221 Q1190 214 1218 221 T1274 221"/>
+      <path d="M1320 235 Q1345 228 1370 235 T1420 235"/>
+    </g>
+    <g class="lake-ripples-near" fill="none" stroke="#69AEB0" stroke-width="2.2" stroke-linecap="round" opacity=".3">
+      <path d="M75 265 Q110 255 145 265 T215 265"/>
+      <path d="M265 286 Q300 278 335 286 T405 286"/>
+      <path d="M472 255 Q514 246 556 255 T640 255"/>
+      <path d="M695 280 Q730 270 765 280 T835 280"/>
+      <path d="M875 260 Q912 251 949 260 T1023 260"/>
+      <path d="M1128 283 Q1165 273 1202 283 T1276 283"/>
+      <path d="M1300 258 Q1332 250 1364 258 T1428 258"/>
+    </g>
+    <g class="lake-sun-glints" fill="none" stroke="#F5D79A" stroke-width="1.7" stroke-linecap="round">
+      <path d="M1078 222 Q1090 219 1102 222"/>
+      <path d="M1060 239 Q1090 234 1120 239"/>
+      <path d="M1082 251 Q1090 249 1098 251"/>
+    </g>
+    <g class="lake-glints" fill="#D1E4D0">
+      <circle cx="170" cy="246" r="1.6"/><circle cx="350" cy="276" r="1.4"/>
+      <circle cx="622" cy="247" r="1.7"/><circle cx="825" cy="293" r="1.5"/>
+      <circle cx="1000" cy="268" r="1.4"/><circle cx="1268" cy="245" r="1.7"/>
+    </g>
   </svg>
   <p>Fast food with a beautiful lake view.</p>
 </section>

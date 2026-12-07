@@ -12,7 +12,7 @@ const MENU = {
  "Burgers":{items:[{n:"Veg Burger",p:90,t:"v",img:"veg-burger.jpg"},{n:"Crunchy Chicken Burger",p:140,t:"n",img:"crunchy-chicken-burger.jpg"}]},
  "Sandwiches":{note:"Other varieties of sandwiches also available.",items:[
   {n:"Veg Corn Sandwich",p:90,t:"v",img:"veg-corn-sandwich.jpg"},{n:"Paneer Tikka Sandwich",p:100,t:"v",img:"paneer-tikka-sandwich.jpg"},
-  {n:"Bombay Sandwich",p:120,t:"v",img:"bombay-sandwich.jpg"},{n:"Chicken Tikka Sandwich",p:null,t:"n",img:"chicken-tikka-sandwich.jpg"}]},
+  {n:"Bombay Sandwich",p:120,t:"v",img:"bombay-sandwich.jpg"},{n:"Chicken Tikka Sandwich",p:150,t:"n",img:"chicken-tikka-sandwich.jpg"}]},
  "Momos":{items:[{n:"Veg Momos",p:90,t:"v",img:"veg-momos.jpg"},{n:"Chicken Momos",p:100,t:"n",img:"chicken-momos.jpg"}]},
  "Chinese":{items:[
   {n:"Veg Noodles",p:90,t:"v",img:"menu-images/veg-noodles.png"},{n:"Veg Fried Rice",p:90,t:"v",img:"menu-images/veg-fried-rice.png"},
@@ -24,13 +24,13 @@ const MENU = {
   {n:"Chicken 65",p:130,t:"n",img:"menu-images/chicken-65.png"},{n:"Chicken Lollipop",p:160,t:"n",img:"menu-images/chicken-lollipop.png"},
   {n:"Anda Omelette",p:70,t:"e",img:"menu-images/anda-omelette.png"},{n:"Anda Pouch",p:70,t:"e",img:"menu-images/anda-pouch.png"}]},
  "Maggi":{items:[
-  {n:"Maggi",p:null,t:"v",img:"menu-images/maggi.png"},{n:"Veg Maggi",p:null,t:"v",img:"veg-maggi.jpg"},
+  {n:"Maggi",p:50,t:"v",img:"menu-images/maggi.png"},{n:"Veg Maggi",p:70,t:"v",img:"veg-maggi.jpg"},
   {n:"Cheese Masala Maggi",p:90,t:"v",img:"cheese-masala-maggi.jpg"},{n:"Chicken Maggi",p:130,t:"n",img:"chicken-maggi.jpg"}]},
  "Beverages":{items:[
   {n:"Hot Coffee",p:30,img:"hot-coffee.jpg"},{n:"Cold Coffee",p:70,img:"menu-images/cold-coffee.png"},
-  {n:"Lemon Tea",p:10,img:"menu-images/lemon-tea.png"},{n:"Black Tea",p:null,img:"menu-images/black-tea.png"},
+  {n:"Lemon Tea",p:10,img:"menu-images/lemon-tea.png"},{n:"Black Tea",p:15,img:"menu-images/black-tea.png"},
   {n:"KitKat Shake",p:120,img:"menu-images/kitkat-shake.png"},{n:"Oreo Shake",p:120,img:"menu-images/oreo-shake.png"},
-  {n:"Chocolate Shake",p:120,img:"menu-images/chocolate-shake.png"},{n:"Strawberry Shake",p:null,img:"menu-images/strawberry-shake.png"}]}
+  {n:"Chocolate Shake",p:120,img:"menu-images/chocolate-shake.png"},{n:"Strawberry Shake",p:120,img:"menu-images/strawberry-shake.png"}]}
 };
 // ===== Menu =====
 const tabs=document.getElementById("tabs"),grid=document.getElementById("grid"),mnote=document.getElementById("mnote");
