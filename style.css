@@ -1,5 +1,5 @@
 :root{--sand:#E4CBA9;--sky:#7FC7CC;--deep:#092F33;--moss:#4B5B34;--terra:#AF5031;--blossom:#FDABA5;--wine:#980204;--sun:#EA8913;
---logo:'Federo','Fraunces',Georgia,serif;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--script:'Pacifico',cursive;--display:'Fredoka','DM Sans',sans-serif;--s:clamp(3rem,8vw,6rem)}
+--logo:'Federo','Fraunces',Georgia,serif;--serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--display:'Fredoka','DM Sans',sans-serif;--s:clamp(3rem,8vw,6rem)}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--sans);background:var(--sand);color:var(--deep);line-height:1.6}
@@ -128,9 +128,9 @@ body{
 }
 .nav.solid{background:rgba(250,243,225,.97);box-shadow:0 4px 18px rgba(101,59,42,.12)}
 .brand{display:flex;align-items:center;color:var(--deep);text-decoration:none}
-.brand-horizontal svg{display:block;width:clamp(218px,27vw,300px);height:auto;overflow:visible}
-.brand-the{font:600 13px var(--display);letter-spacing:3px;fill:var(--terra)}
-.brand-script{font:34px var(--script);fill:var(--deep)}
+.brand-horizontal svg{display:block;width:clamp(228px,29vw,320px);height:auto;overflow:visible}
+.brand-the{font:600 12px var(--display);letter-spacing:3px;fill:var(--terra)}
+.brand-name{font:600 24px var(--display);letter-spacing:.3px;fill:var(--deep)}
 .brand-tag{font:600 8px var(--display);letter-spacing:1px;fill:var(--moss)}
 nav a{margin-left:clamp(.65rem,1.5vw,1.5rem);color:var(--deep);font-family:var(--display);font-size:1rem}
 nav a:hover{color:var(--terra)}
@@ -163,14 +163,13 @@ nav a:hover{color:var(--terra)}
 }
 .hero-copy{position:relative;z-index:1;max-width:570px}
 .brand-stacked{display:block}
-.hero-brand{width:clamp(102px,12vw,138px);height:auto;margin:0 0 .4rem -8px;overflow:visible}
-.badge-arch,.badge-curve{fill:none;stroke:var(--terra);stroke-width:3}
-.badge-curved{font:600 13px var(--display);letter-spacing:3px;fill:var(--moss)}
-.badge-script{font:36px var(--script);fill:var(--terra)}
-.badge-ribbon{fill:var(--deep);stroke:var(--sun);stroke-width:2}
-.badge-tag{font:600 8px var(--display);letter-spacing:.7px;fill:var(--sand)}
-.badge-flower{fill:var(--sun)}
-.badge-town{font:600 9px var(--display);letter-spacing:2px;fill:var(--terra)}
+.hero-brand{width:clamp(128px,15vw,172px);height:auto;margin:0 0 .4rem -8px;overflow:visible}
+.badge-arch{fill:none;stroke:var(--terra);stroke-width:8;stroke-linecap:round}
+.badge-the{font:600 15px var(--display);letter-spacing:3px;fill:var(--moss)}
+.badge-vertical{font:700 29px var(--display);letter-spacing:-1px;text-anchor:middle;fill:#302D2A}
+.badge-cafe{font:700 53px var(--display);letter-spacing:2px;fill:#302D2A}
+.badge-tag{font:600 10px var(--display);letter-spacing:.5px;fill:var(--deep)}
+.badge-pine{fill:var(--terra)}
 .hero .eyebrow,.about .eyebrow,.order-callout .eyebrow{
   margin:0 0 .75rem;
   color:var(--terra);
@@ -342,15 +341,12 @@ footer{
   background:#092F33;
   color:#F7E8CE
 }
-.footer-brand{width:142px;margin-bottom:.4rem}
+.footer-brand{width:172px;margin-bottom:.4rem}
 .footer-brand svg{display:block;width:100%;height:auto;overflow:visible}
-footer .badge-arch,footer .badge-curve{stroke:#E4CBA9}
-footer .badge-curved{fill:#FAF3E1}
-footer .badge-script{fill:#FDABA5}
-footer .badge-ribbon{fill:#E4CBA9;stroke:#EA8913}
-footer .badge-tag{fill:#092F33}
-footer .badge-flower{fill:#EA8913}
-footer .badge-town{fill:#F7E8CE}
+footer .badge-arch{stroke:#E4CBA9}
+footer .badge-the,footer .badge-vertical,footer .badge-cafe{fill:#FAF3E1}
+footer .badge-tag{fill:#F7E8CE}
+footer .badge-pine{fill:#EA8913}
 footer p{font-size:.85rem}
 
 @media(max-width:1000px){
@@ -386,7 +382,7 @@ footer p{font-size:.85rem}
   .scene-frame{aspect-ratio:1.12/1;border-width:6px}
   .scene-caption{font-size:.82rem}
   .hero-copy{max-width:600px;margin:auto}
-  .hero-brand{width:96px;margin-bottom:.2rem}
+  .hero-brand{width:134px;margin-bottom:.2rem}
   .hero h1{font-size:clamp(2.65rem,10vw,4.15rem)}
   .hero .lead{margin:.85rem 0 1.2rem}
   .hero .cta .btn{flex:1;text-align:center}
