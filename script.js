@@ -53,16 +53,18 @@ show(Object.keys(MENU)[0]);
 document.getElementById("hours").textContent=HOURS;
 document.getElementById("yr").textContent=new Date().getFullYear();
 const nav=document.getElementById("nav"),links=document.getElementById("links"),bg=document.getElementById("burger");
-addEventListener("scroll",()=>nav.classList.toggle("solid",scrollY>40));
-bg.onclick=()=>{const o=links.classList.toggle("open");bg.setAttribute("aria-expanded",o)};
-links.onclick=()=>links.classList.remove("open");
+addEventListener("scroll",()=>nav.classList.toggle("solid",scrollY>24),{passive:true});
+const setNavOpen=open=>{
+  links.classList.toggle("open",open);
+  bg.setAttribute("aria-expanded",String(open));
+  bg.setAttribute("aria-label",open?"Close navigation":"Open navigation");
+};
+bg.onclick=()=>setNavOpen(!links.classList.contains("open"));
+links.addEventListener("click",event=>{
+  if(event.target.closest("a"))setNavOpen(false);
+});
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"&&links.classList.contains("open")){setNavOpen(false);bg.focus()}
+});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-// ===== Hero parallax (skipped for reduced motion) =====
-if(!matchMedia("(prefers-reduced-motion: reduce)").matches){
-  const L=[...document.querySelectorAll(".l")];let mx=0,t=false;
-  const go=()=>{t=false;const y=Math.min(scrollY,innerHeight);L.forEach(l=>{const d=+l.dataset.d;l.style.transform=`translate(${mx*d*80}px,${y*d}px)`})};
-  const q=()=>{if(!t){t=true;requestAnimationFrame(go)}};
-  addEventListener("scroll",q,{passive:true});
-  addEventListener("mousemove",e=>{mx=e.clientX/innerWidth-.5;q()},{passive:true});
-}

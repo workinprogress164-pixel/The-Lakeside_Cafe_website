@@ -6,74 +6,197 @@
 <title>The Lakeside Cafe | Bramhapuri</title>
 <meta name="description" content="Fast food, pizzas, burgers, momos, Chinese and shakes beside the lake in Bramhapuri.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Federo&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23092F33'/%3E%3Ccircle cx='50' cy='52' r='18' fill='%23EA8913'/%3E%3Crect y='60' width='100' height='40' fill='%237FC7CC'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='47' fill='%23FAF3E1' stroke='%23AF5031' stroke-width='5'/%3E%3Ccircle cx='50' cy='36' r='15' fill='%23EA8913'/%3E%3Cpath d='M19 54q15-9 31 0t31 0M26 64q12-7 24 0t24 0' fill='none' stroke='%23092F33' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M29 43h38l-4 24q-15 10-30 0z' fill='%23E4CBA9' stroke='%23AF5031' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M67 49q16-2 10 12h-9' fill='none' stroke='%23AF5031' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="logo" viewBox="0 0 100 100"><clipPath id="lc"><circle cx="50" cy="50" r="38"/></clipPath>
-<circle cx="50" cy="50" r="47" fill="#092F33" stroke="#FDABA5" stroke-width="2"/>
-<g clip-path="url(#lc)"><rect width="100" height="100" fill="#7FC7CC"/><circle cx="50" cy="56" r="20" fill="#EA8913"/><rect y="58" width="100" height="42" fill="#0f4a50"/>
-<path d="M18 68q8-6 16 0t16 0 16 0 16 0M24 80q8-6 16 0t16 0 16 0" stroke="#E4CBA9" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
-<path d="M50 20C42 8 30 10 28 15c6 8 16 9 22 5Z" fill="#FDABA5"/><path d="M50 20C58 8 70 10 72 15c-6 8-16 9-22 5Z" fill="#E4CBA9"/>
-<g fill="#FDABA5"><ellipse cx="9" cy="50" rx="4" ry="8"/><ellipse cx="91" cy="50" rx="4" ry="8"/><ellipse cx="50" cy="93" rx="8" ry="4"/></g></symbol>
+<symbol id="cafe-mark" viewBox="0 0 100 100">
+  <circle cx="50" cy="51" r="45" fill="#FAF3E1" stroke="#AF5031" stroke-width="3"/>
+  <circle cx="50" cy="38" r="17" fill="#EA8913"/>
+  <path d="M17 53q16-10 33 0t33 0M20 64q15-9 30 0t30 0" fill="none" stroke="#092F33" stroke-width="3" stroke-linecap="round"/>
+  <path d="M30 43h38l-4 27q-15 9-30 0z" fill="#E4CBA9" stroke="#AF5031" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M68 50q16-2 10 13h-9M35 46h27" fill="none" stroke="#AF5031" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 23q-9-13 0-17M55 23q9-13 0-17" fill="none" stroke="#AF5031" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M22 30q-9-10-15-5 4 11 15 9m2-4q10-12 15-7-5 11-15 9" fill="#4B5B34" stroke="#092F33" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="25" cy="29" r="2" fill="#EA8913"/>
+</symbol>
 <symbol id="leaf" viewBox="0 0 40 60"><path d="M20 2C38 20 36 46 20 58 4 46 2 20 20 2Z" fill="currentColor"/><path d="M20 10V54" stroke="#FFF7E8" stroke-opacity=".5" stroke-width="1.5"/></symbol>
 </defs></svg>
 <header class="nav" id="nav">
-  <a href="#top" class="logo" aria-label="The Lakeside Cafe, home"><svg class="emb"><use href="#logo"/></svg><span>The Lakeside Cafe</span></a>
-  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
-  <nav id="links"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
+  <a href="#top" class="brand brand-horizontal" aria-label="The Lakeside Cafe, home">
+    <svg viewBox="0 0 420 88" aria-hidden="true"><use href="#cafe-mark" x="1" y="3" width="80" height="80"/><text class="brand-the" x="91" y="28">THE</text><text class="brand-script" x="88" y="60">Lakeside</text><text class="brand-tag" x="93" y="78">CAFE &amp; FAMILY RESTAURANT</text></svg>
+  </a>
+  <button class="burger" id="burger" aria-label="Open navigation" aria-controls="links" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="links" aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#menu">Menu</a><a href="#contact">Contact</a></nav>
 </header>
 
 <section class="hero" id="top">
-  <div class="scene" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#092F33"/><stop offset=".4" stop-color="#14575d"/><stop offset=".68" stop-color="#7FC7CC"/><stop offset=".88" stop-color="#FDABA5"/><stop offset="1" stop-color="#EA8913"/></linearGradient>
-      <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EA8913" stop-opacity=".75"/><stop offset=".12" stop-color="#7FC7CC"/><stop offset=".6" stop-color="#14575d"/><stop offset="1" stop-color="#092F33"/></linearGradient>
-      <radialGradient id="gl"><stop offset="0" stop-color="#EA8913" stop-opacity=".7"/><stop offset="1" stop-color="#EA8913" stop-opacity="0"/></radialGradient>
-      <filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="3" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="16"/></filter>
-      <filter id="pp"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" result="t"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .25 0 0 0 .45 0"/></filter>
-      <g id="trees" filter="url(#wc)"><g fill="#2f3d22"><rect x="95" y="480" width="22" height="130"/><rect x="1318" y="470" width="24" height="140"/></g>
-        <g fill="#4B5B34"><circle cx="110" cy="440" r="120"/><circle cx="250" cy="520" r="90"/><circle cx="20" cy="530" r="110"/><circle cx="1330" cy="430" r="125"/><circle cx="1200" cy="520" r="85"/><circle cx="1430" cy="520" r="100"/></g>
-        <g fill="#6b7f44" opacity=".8"><circle cx="140" cy="400" r="62"/><circle cx="1350" cy="390" r="66"/><circle cx="60" cy="470" r="50"/></g>
-        <g fill="#FDABA5" opacity=".85"><circle cx="190" cy="450" r="9"/><circle cx="120" cy="500" r="7"/><circle cx="1290" cy="450" r="9"/><circle cx="1380" cy="480" r="7"/></g></g>
-    </defs>
-    <rect width="1440" height="900" fill="url(#sky)"/>
-    <g class="l" data-d=".03"><circle class="glow" cx="1000" cy="540" r="300" fill="url(#gl)"/><circle cx="1000" cy="545" r="62" fill="#EA8913"/></g>
-    <g class="l" data-d=".06"><path d="M0 700V470C150 420 300 470 450 450 650 420 800 410 1000 455 1200 495 1330 430 1440 460V700Z" fill="#3f6b6e" opacity=".6" filter="url(#wc)"/></g>
-    <g class="l" data-d=".1"><path d="M0 700V525C200 485 380 545 600 525 800 505 1000 540 1200 520 1320 510 1400 525 1440 520V700Z" fill="#4B5B34" filter="url(#wc)"/><use href="#trees"/></g>
-    <rect y="580" width="1440" height="340" fill="url(#lake)"/>
-    <g opacity=".3" clip-path="inset(580px 0 0 0)"><use href="#trees" transform="translate(0 1160) scale(1 -1)"/></g>
-    <g fill="#FFD9A0"><rect class="sh" x="940" y="590" width="120" height="5" rx="2.5"/><rect class="sh" x="960" y="610" width="80" height="5" rx="2.5" style="animation-delay:-1s"/><rect class="sh" x="930" y="632" width="140" height="5" rx="2.5" style="animation-delay:-2s"/><rect class="sh" x="975" y="660" width="55" height="5" rx="2.5" style="animation-delay:-3s"/><rect class="sh" x="945" y="690" width="110" height="5" rx="2.5" style="animation-delay:-.5s"/></g>
-    <ellipse class="rp" cx="360" cy="730" rx="120" ry="22"/><ellipse class="rp" cx="1150" cy="800" rx="140" ry="26" style="animation-delay:-3s"/><ellipse class="rp" cx="640" cy="850" rx="110" ry="20" style="animation-delay:-5s"/>
-    <g class="l" data-d=".18" fill="#2f3d22" filter="url(#wc)"><path d="M40 900C50 820 60 790 75 760 80 800 90 850 100 900ZM120 900C130 840 150 810 165 790 165 830 160 870 160 900ZM1280 900C1290 830 1310 800 1325 775 1330 820 1335 860 1345 900Z"/></g>
-    <rect width="1440" height="900" filter="url(#pp)" opacity=".5" style="mix-blend-mode:multiply"/>
-  </svg></div>
-  <div class="leaves" aria-hidden="true">
-    <svg class="leaf" style="--x:12%;--w:22px;--c:#4B5B34;--t:26s;--dl:0s"><use href="#leaf"/></svg>
-    <svg class="leaf" style="--x:34%;--w:16px;--c:#FDABA5;--t:32s;--dl:-9s"><use href="#leaf"/></svg>
-    <svg class="leaf" style="--x:58%;--w:20px;--c:#AF5031;--t:29s;--dl:-16s"><use href="#leaf"/></svg>
-    <svg class="leaf" style="--x:78%;--w:15px;--c:#4B5B34;--t:35s;--dl:-4s"><use href="#leaf"/></svg>
-    <svg class="leaf" style="--x:90%;--w:18px;--c:#FDABA5;--t:30s;--dl:-21s"><use href="#leaf"/></svg>
-  </div>
-  <div class="hero-in">
-    <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
-    <p class="eyebrow">Cafe &amp; Family Restaurant · Bramhapuri</p>
-    <h1><span class="ln" style="--i:0"><span>Good Food.</span></span><span class="ln" style="--i:1"><span>Better Vibes.</span></span><span class="ln" style="--i:2"><span><em>By the Lake.</em></span></span></h1>
-    <p class="lead">The Lakeside Cafe is a cafe and family restaurant at Shesh Nagar, Bramhapuri. Freshly made pizzas, burgers, momos, Chinese and shakes, served beside the water.</p>
-    <div class="cta"><a class="btn" href="#menu">Explore Our Menu</a><a class="btn ghost" href="#about">Discover The Cafe</a></div>
+  <div class="hero-layout">
+    <div class="hero-copy">
+      <svg class="brand-stacked hero-brand" viewBox="0 0 260 290" role="img" aria-label="The Lakeside Cafe, cafe and family restaurant">
+        <path class="badge-arch" d="M35 115a95 95 0 0 1 190 0"/>
+        <path class="badge-curve" id="badge-curve" d="M43 101a88 88 0 0 1 174 0"/>
+        <text class="badge-curved"><textPath href="#badge-curve" startOffset="50%" text-anchor="middle">THE LAKESIDE</textPath></text>
+        <use href="#cafe-mark" x="86" y="82" width="88" height="88"/>
+        <text class="badge-script" x="130" y="193" text-anchor="middle">Lakeside</text>
+        <path class="badge-ribbon" d="M25 210q105 12 210 0v34q-105-12-210 0Z"/>
+        <text class="badge-tag" x="130" y="232" text-anchor="middle">CAFE &amp; FAMILY RESTAURANT</text>
+        <path class="badge-flower" d="M34 266l3 5 6-1-3 5 3 5-6-1-3 5-2-5-6 1 3-5-3-5 6 1Z"/>
+        <text class="badge-town" x="130" y="278" text-anchor="middle">BRAMHAPURI</text>
+        <path class="badge-flower" d="M226 266l3 5 6-1-3 5 3 5-6-1-3 5-2-5-6 1 3-5-3-5 6 1Z"/>
+      </svg>
+      <p class="eyebrow">A little lakeside warmth in Bramhapuri</p>
+      <h1>Good Food.<br>Better Vibes.<br><em>By the Lake.</em></h1>
+      <p class="lead">Come by for something freshly made, a warm cup, and an easy-going meal with your favourite people.</p>
+      <div class="cta"><a class="btn" href="#menu">Explore Our Menu</a><a class="btn ghost" href="#about">Discover The Cafe</a></div>
+    </div>
+    <div class="hero-art">
+      <!-- REAL PHOTO SLOT: Replace this original illustration only with a verified photo of the actual cafe, saved as assets/lakeside-cafe.jpg. Do not describe this illustration as a photograph or as the real premises. -->
+      <div class="scene-frame">
+        <svg class="terrace-scene" viewBox="0 0 680 600" role="img" aria-labelledby="terrace-title terrace-desc">
+          <title id="terrace-title">A hand-painted lakeside cafe illustration</title>
+          <desc id="terrace-desc">A cozy wooden terrace with a table, two chairs, a steaming coffee, hanging lanterns and plants, a small cafe sign, and the lake at sunset.</desc>
+          <defs>
+            <linearGradient id="scene-sky" x2="0" y2="1"><stop stop-color="#F8E8CE"/><stop offset=".58" stop-color="#FDABA5"/><stop offset="1" stop-color="#EA8913"/></linearGradient>
+            <linearGradient id="scene-water" x2="0" y2="1"><stop stop-color="#7FC7CC"/><stop offset="1" stop-color="#55999A"/></linearGradient>
+            <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#9B5835"/><stop offset="1" stop-color="#653B2A"/></linearGradient>
+            <radialGradient id="lamp-glow"><stop stop-color="#FFE7A0" stop-opacity=".85"/><stop offset="1" stop-color="#EA8913" stop-opacity="0"/></radialGradient>
+            <filter id="paint-soft" x="-.08" y="-.08" width="1.16" height="1.16"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="8" result="grain"/><feDisplacementMap in="SourceGraphic" in2="grain" scale="2.5"/></filter>
+          </defs>
+          <rect width="680" height="600" fill="url(#scene-sky)"/>
+          <circle cx="486" cy="211" r="58" fill="#EA8913" opacity=".86"/>
+          <path d="M0 264q93-47 194-4t204-3q123-53 282-5v112H0Z" fill="#4B5B34" opacity=".74"/>
+          <path d="M0 310q108-29 217 2t222-3q113-31 241 6v139H0Z" fill="url(#scene-water)"/>
+          <g class="water-shimmer" fill="none" stroke="#FFF4DC" stroke-linecap="round">
+            <path d="M57 352h114M340 376h128M490 336h89M196 407h89" stroke-width="4" opacity=".78"/>
+            <path d="M82 389h68M422 416h102M259 340h49" stroke-width="3" opacity=".64"/>
+          </g>
+          <path d="M0 0h680v44q-166 26-340 0T0 48Z" fill="#74442E"/>
+          <path d="M0 30q166-25 340 1t340-1" fill="none" stroke="#C1834F" stroke-width="9"/>
+          <g fill="none" stroke="#E4CBA9" stroke-width="2">
+            <path d="M68 34v70q34 25 68 0V37M68 47h68"/>
+            <path d="M172 37v48q28 21 56 0V38M172 48h56"/>
+            <path d="M286 38v62q30 23 60 0V37M286 49h60"/>
+            <path d="M420 36v49q28 21 56 0V35M420 47h56"/>
+            <path d="M538 31v65q31 23 62 0V29M538 43h62"/>
+          </g>
+          <g class="lantern-glow">
+            <ellipse cx="102" cy="98" rx="42" ry="49" fill="url(#lamp-glow)"/>
+            <ellipse cx="314" cy="94" rx="42" ry="48" fill="url(#lamp-glow)"/>
+            <ellipse cx="566" cy="91" rx="42" ry="48" fill="url(#lamp-glow)"/>
+          </g>
+          <g filter="url(#paint-soft)" stroke="#653B2A" stroke-width="4" stroke-linejoin="round">
+            <g transform="translate(82 67)">
+              <path d="M0 0v10m-15 0h30l-3 43q-12 13-24 0Z" fill="#AF5031"/>
+              <path d="M-11 20h22M-10 31h20" stroke="#F3C77C" stroke-width="3"/>
+              <path d="M-6 53v8m12-8v8" fill="none"/>
+            </g>
+            <g transform="translate(294 64)">
+              <path d="M0 0v11m-16 0h32l-3 48q-13 13-26 0Z" fill="#AF5031"/>
+              <path d="M-12 22h24M-11 35h22" stroke="#F3C77C" stroke-width="3"/>
+              <path d="M-6 59v8m12-8v8" fill="none"/>
+            </g>
+            <g transform="translate(544 61)">
+              <path d="M0 0v10m-15 0h30l-3 44q-12 12-24 0Z" fill="#AF5031"/>
+              <path d="M-11 20h22M-10 32h20" stroke="#F3C77C" stroke-width="3"/>
+              <path d="M-6 54v8m12-8v8" fill="none"/>
+            </g>
+          </g>
+          <g class="hanging-plant" stroke="#4B5B34" stroke-width="4" stroke-linecap="round">
+            <path d="M628 42v42m0 0q-12 23-25 29m25-29q12 19 24 22m-24-9q-7 22-11 35"/>
+            <path d="M603 111q-13-15-22-9 5 15 22 14m22-22q10-17 20-12-3 15-18 17m-23 27q-13-10-20-3 7 11 19 10m25-8q10-12 18-6-4 12-17 14" fill="#7B8C55" stroke-width="2"/>
+            <path d="M590 80l12 6m14-5-10 9" fill="none" stroke="#AF5031" stroke-width="3"/>
+          </g>
+          <path d="M0 438q166-28 340 1t340-2v163H0Z" fill="url(#wood)"/>
+          <g stroke="#C18451" stroke-width="3" opacity=".72">
+            <path d="M0 477h680M0 524h680M0 570h680"/>
+            <path d="M83 438l-30 162m158-163-14 163m170-162v162m173-162 18 162m85-162 32 162"/>
+          </g>
+          <g filter="url(#paint-soft)" stroke="#653B2A" stroke-width="5" stroke-linejoin="round">
+            <g transform="translate(98 363)">
+              <path d="M0 58V0h91v58M10 15h70M10 24v42m71-42v42" fill="#AF5031"/>
+              <path d="M4 58h84l8 40H-4Z" fill="#C77C48"/>
+              <path d="M10 98v44m60-44v44" fill="none"/>
+              <path d="M-1 116h100" fill="none" stroke="#E4CBA9" stroke-width="7"/>
+            </g>
+            <g transform="translate(478 362)">
+              <path d="M0 58V0h91v58M10 15h70M10 24v42m71-42v42" fill="#AF5031"/>
+              <path d="M4 58h84l8 40H-4Z" fill="#C77C48"/>
+              <path d="M10 98v44m60-44v44" fill="none"/>
+              <path d="M-1 116h100" fill="none" stroke="#E4CBA9" stroke-width="7"/>
+            </g>
+          </g>
+          <g filter="url(#paint-soft)">
+            <path d="M197 362l14-51h249l17 51Z" fill="#7E4B30" stroke="#653B2A" stroke-width="6" stroke-linejoin="round"/>
+            <path d="M211 311q120-23 249 0l-4 13q-127-18-241 0Z" fill="#D3955E"/>
+            <path d="M220 359l-19 112m231-112 19 112m-143-108v101m55-101v101" stroke="#653B2A" stroke-width="8" stroke-linecap="round"/>
+            <path d="M193 472h43m190 0h43" stroke="#C18451" stroke-width="9" stroke-linecap="round"/>
+            <g transform="translate(313 257)" stroke="#AF5031" stroke-width="4" stroke-linejoin="round">
+              <path d="M-26 22h53l-5 48q-21 13-42 0Z" fill="#FAF3E1"/>
+              <path d="M27 33q25-4 18 16-4 9-21 8" fill="none"/>
+              <path d="M-12 34h25" stroke="#EA8913" stroke-width="4"/>
+              <path d="M-10 7q-10-10 0-18m12 18q-10-10 0-18" fill="none" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <path d="M290 350q24-11 48 0" fill="none" stroke="#F5D7A5" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(374 202)" filter="url(#paint-soft)">
+            <path d="M0 0h105v123H0Z" fill="#24443A" stroke="#653B2A" stroke-width="7" stroke-linejoin="round"/>
+            <path d="M9 10h87v103H9Z" fill="#315247"/>
+            <text x="52" y="43" fill="#F9D995" font-family="Fredoka,sans-serif" font-size="21" font-weight="600" text-anchor="middle">CAFE</text>
+            <path d="M22 56h61m-53 11h45m-52 12h60" stroke="#E4CBA9" stroke-width="3" stroke-linecap="round"/>
+            <path d="M-12 123h129l-10 17H-2Z" fill="#A6663F" stroke="#653B2A" stroke-width="4"/>
+          </g>
+          <g class="scene-leaf" fill="#4B5B34">
+            <path d="M58 254q-30-31-45-14 12 27 45 21m8-18q17-38 37-30-4 31-31 39m-42 16q-28-15-39 2 21 18 45 7" opacity=".85"/>
+          </g>
+        </svg>
+      </div>
+      <p class="scene-caption"><span aria-hidden="true">✦</span> An illustrated little lakeside moment <span aria-hidden="true">✦</span></p>
+    </div>
   </div>
 </section>
 
-<section class="about reveal" id="about">
-  <h2>A cafe by the water</h2>
-  <p>The Lakeside Cafe is a cafe and family restaurant at Shesh Nagar in Bramhapuri, right beside a lake. Every item is freshly made with clean, premium ingredients, from pizzas and burgers to momos, Chinese and Maggi.</p>
-  <div class="feats">
-    <div><b>Lake view</b><span>Delicious fast food with a beautiful lake view</span></div>
-    <div><b>Fresh &amp; clean</b><span>Freshly made with clean, premium ingredients</span></div>
-    <div><b>All types of fast food</b><span>Pizza, burgers, sandwiches, momos, Chinese, snacks, drinks</span></div>
-    <div><b>Open daily</b><span>12 PM to 10 PM</span></div>
+<section class="about" id="about">
+  <div class="about-inner">
+    <p class="eyebrow">A warm welcome, just around the corner</p>
+    <h2 class="sign-heading">Discover the Cafe</h2>
+    <p class="about-intro">Some days call for a quick bite, some for a long chat. At The Lakeside Cafe, there’s always something freshly made and a friendly place to enjoy it, right here in Bramhapuri.</p>
+    <div class="feats">
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M28 48s17-17 17-29a17 17 0 1 0-34 0c0 12 17 29 17 29Z" fill="#FDABA5" stroke="#AF5031" stroke-width="2.5"/><circle cx="28" cy="19" r="5" fill="#FAF3E1" stroke="#AF5031" stroke-width="2"/><path d="M6 48q10-5 20 0t20 0" fill="none" stroke="#7FC7CC" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Right beside the lake</h3><p>Find us at Shesh Nagar, near Ganvir Hospital in Bramhapuri.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M11 26h34l-4 21H15Z" fill="#E4CBA9" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/><path d="M16 26q2-12 9-8 5-14 11-2 7-5 8 10" fill="#7B8C55" stroke="#4B5B34" stroke-width="2.5"/><circle cx="25" cy="31" r="3" fill="#EA8913"/><circle cx="35" cy="37" r="3" fill="#FDABA5"/></svg>
+        <h3>Fresh, every time</h3><p>Each item is freshly made with clean, premium ingredients.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M10 41 25 12q2-4 5 0l17 29Z" fill="#EA8913" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/><path d="m19 32 19 1M24 23l12 1" stroke="#FAF3E1" stroke-width="2.5" stroke-linecap="round"/><circle cx="29" cy="28" r="2.5" fill="#4B5B34"/><circle cx="33" cy="36" r="2.5" fill="#4B5B34"/></svg>
+        <h3>Pizza, burgers &amp; sandwiches</h3><p>Familiar favourites, freshly made for a relaxed cafe stop.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M8 32q20 3 40 0l-4 15H12Z" fill="#FDABA5" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 30q8-11 14 0 8-13 15 0 6-8 9 0" fill="#EA8913" stroke="#AF5031" stroke-width="2.5"/><path d="M23 18q-5-5 0-10m10 10q-5-5 0-10" fill="none" stroke="#AF5031" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Momos &amp; Chinese</h3><p>Noodles, fried rice and manchurian, made fresh and served warm.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M8 21h39l-5 25H13Z" fill="#E4CBA9" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 23q10 3 18 0t12 0" fill="none" stroke="#EA8913" stroke-width="4" stroke-linecap="round"/><path d="M18 17v-6m10 6V7m10 10v-6" stroke="#4B5B34" stroke-width="2.5" stroke-linecap="round"/><path d="M17 33q10-6 19 0" fill="none" stroke="#AF5031" stroke-width="2"/></svg>
+        <h3>Maggi, fries &amp; snacks</h3><p>Easy-going comfort food, with egg dishes on the menu too.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><path d="M12 23h29l-3 22H16Z" fill="#E4CBA9" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/><path d="M41 27q12-2 7 10-3 4-9 3" fill="none" stroke="#AF5031" stroke-width="2.5"/><path d="M19 16q-5-5 0-10m10 10q-5-5 0-10" fill="none" stroke="#AF5031" stroke-width="2.5" stroke-linecap="round"/><path d="M17 29h19" stroke="#EA8913" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Coffee, tea &amp; thick shakes</h3><p>Pick a warm cup or a cool shake to go with your day.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><circle cx="20" cy="17" r="7" fill="#FDABA5" stroke="#AF5031" stroke-width="2.5"/><circle cx="38" cy="19" r="6" fill="#EA8913" stroke="#AF5031" stroke-width="2.5"/><path d="M7 43q1-14 13-14t13 14Zm22 0q1-12 9-12t10 12Z" fill="#7FC7CC" stroke="#AF5031" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <h3>A place for your people</h3><p>A family restaurant for sharing a meal with family and friends.</p>
+      </article>
+      <article class="feature-card">
+        <svg class="feature-icon" viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="29" r="19" fill="#FAF3E1" stroke="#AF5031" stroke-width="3"/><path d="M28 17v13l9 5" fill="none" stroke="#4B5B34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="m28 4 2 4 5-1-2 4" fill="none" stroke="#EA8913" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <h3>Open every day</h3><p>Drop in any day between 12 PM and 10 PM.</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -109,6 +232,16 @@
   <p>Fast food with a beautiful lake view.</p>
 </section>
 
+<section class="order-callout" aria-labelledby="order-title">
+  <div class="order-inner">
+    <div class="order-doodle" aria-hidden="true">
+      <svg viewBox="0 0 120 100"><path d="M25 42h56l-5 38q-23 12-46 0Z" fill="#E4CBA9" stroke="#AF5031" stroke-width="4" stroke-linejoin="round"/><path d="M81 50q24-4 15 15-5 8-17 6" fill="none" stroke="#AF5031" stroke-width="4"/><path d="M39 31q-9-10 0-19m17 19q-9-10 0-19" fill="none" stroke="#AF5031" stroke-width="3" stroke-linecap="round"/><path d="M35 53h34" stroke="#EA8913" stroke-width="4" stroke-linecap="round"/></svg>
+    </div>
+    <div><p class="eyebrow">A warm welcome is waiting</p><h2 id="order-title">Fancy something freshly made?</h2><p>Give us a call to order, or come find us in Shesh Nagar.</p></div>
+    <div class="order-actions"><a class="btn" href="tel:+919579367596">Call to order</a><a class="btn order-directions" href="https://www.google.com/maps/search/?api=1&amp;query=The+Lakeside+Cafe+Shesh+Nagar+Bramhapuri" target="_blank" rel="noopener">Get directions</a></div>
+  </div>
+</section>
+
 <section class="visit reveal" id="contact">
   <h2>Contact &amp; Visit</h2>
   <p class="sub">Call us, or drop by at Shesh Nagar.</p>
@@ -121,7 +254,18 @@
 </section>
 
 <a class="callfab" href="tel:+919579367596" aria-label="Call The Lakeside Cafe">Call</a>
-<footer><a class="logo" href="#top"><svg class="emb"><use href="#logo"/></svg><span>The Lakeside Cafe</span></a><br>Cafe &amp; Family Restaurant · Shesh Nagar, Bramhapuri<br>© <span id="yr"></span> The Lakeside Cafe, Bramhapuri · College project, not the official website</footer>
+<footer>
+  <a href="#top" class="brand brand-stacked footer-brand" aria-label="The Lakeside Cafe, home">
+    <svg viewBox="0 0 260 290" aria-hidden="true">
+      <path class="badge-arch" d="M35 115a95 95 0 0 1 190 0"/><path class="badge-curve" id="footer-badge-curve" d="M43 101a88 88 0 0 1 174 0"/><text class="badge-curved"><textPath href="#footer-badge-curve" startOffset="50%" text-anchor="middle">THE LAKESIDE</textPath></text>
+      <use href="#cafe-mark" x="86" y="82" width="88" height="88"/><text class="badge-script" x="130" y="193" text-anchor="middle">Lakeside</text>
+      <path class="badge-ribbon" d="M25 210q105 12 210 0v34q-105-12-210 0Z"/><text class="badge-tag" x="130" y="232" text-anchor="middle">CAFE &amp; FAMILY RESTAURANT</text>
+      <path class="badge-flower" d="M34 266l3 5 6-1-3 5 3 5-6-1-3 5-2-5-6 1 3-5-3-5 6 1Z"/><text class="badge-town" x="130" y="278" text-anchor="middle">BRAMHAPURI</text><path class="badge-flower" d="M226 266l3 5 6-1-3 5 3 5-6-1-3 5-2-5-6 1 3-5-3-5 6 1Z"/>
+    </svg>
+  </a>
+  <p>Cafe &amp; Family Restaurant · Shesh Nagar, Bramhapuri</p>
+  <p>© <span id="yr"></span> The Lakeside Cafe, Bramhapuri · College project, not the official website</p>
+</footer>
 <script src="script.js"></script>
 </body>
 </html>
